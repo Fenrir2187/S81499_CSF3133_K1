@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust Tales - Travel Blog</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 3. Side Navigation -->
+  <div class="side-nav">
+    <a href="#home">Home</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#author">Blogger</a>
+    <a href="#bucketlist">Bucket List</a>
+    <a href="#tips">Travel Tips</a>
+    <a href="#newsletter">Subscribe</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <!-- 1. Transparent Image Text -->
+    <section id="home" class="hero">
+      <img src="IMG/hero.jpg" alt="Scenic Mountain Landscape">
+      <div class="overlay-text">
+        <h1>Explore the World</h1>
+        <p>Stories, Guides &amp; Photography from Around the Globe</p>
+      </div>
+    </section>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="destinations" class="box">
+      <h2>Featured Destinations</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="IMG/slide1.jpg" alt="Kyoto, Japan">
+          <div class="caption">Kyoto, Japan</div>
+        </div>
+        <div class="slide fade">
+          <img src="IMG/slide2.jpg" alt="Santorini, Greece">
+          <div class="caption">Santorini, Greece</div>
+        </div>
+        <div class="slide fade">
+          <img src="IMG/slide3.jpg" alt="Swiss Alps">
+          <div class="caption">Swiss Alps</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="author" class="box">
+      <h2>Meet the Traveler</h2>
+      <div class="profile-card">
+        <img src="IMG/profile.jpg" alt="Travel Blogger" class="profile-img">
+        <h3>Kim Aleks</h3>
+        <p class="title">Travel Blogger &amp; Photographer</p>
+        <p>24 Countries Explored</p>
+        <div class="social-links">
+          <a href="#"><i class="fa fa-globe"></i></a>
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+          <a href="#"><i class="fa fa-facebook"></i></a>
+        </div>
+        <button class="contact-btn">Follow Journey</button>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="bucketlist" class="box">
+      <h2>2026 Travel Goal Progress</h2>
+      <p>Track destinations visited this year (Click to log a trip!)</p>
+      <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <button id="increase-btn">Log New Destination (+20%)</button>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="tips" class="box">
+      <h2>Quick Travel Tips</h2>
+      <button class="collapsible">Click for Packing &amp; Budget Advice</button>
+      <div class="collapsible-content">
+        <p>Pack light with versatile layers, keep digital copies of your passport, and book intercity trains early to save up to 40% on fares.</p>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image -->
+    <section id="newsletter" class="form-section">
+      <img src="IMG/form-bg.jpg" alt="Beach Sunset">
+      <div class="form-container">
+        <h2>Join the Travel Club</h2>
+        <form action="#" method="post">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Create a password" required>
+
+          <button type="submit">Sign Up</button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
