@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+
+    <!--Fixed Left Side Navigation-->
+    <nav class="sidenav">
+        <a href="#home">Home</a>
+        <a href="#gallery">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!--Main Page Content Container-->
+    <div class="main-content">
+        <!--Event Banner with Transparent Overlay Text -->
+        <section id="home" class="banner">
+            <img src="IMG/Beach.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!--Automatic Photo Slideshow-->
+        <section id="gallery" class="section-box">
+            <h2>Past Volunteer Activities</h2>
+            <div class="slide"><img src="IMG/pic1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="IMG/pic2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="IMG/pic3.jpeg" alt="Recycling booth"></div>
+        </section>
+
+        <!--Volunteer Registration Progress Bar-->
+        <section id="registration" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+                <span class="progress-text" id="progress-text">0%</span>
+            </div>
+            <p id="status-message" class="status-msg"></p>
+            <button id="join" type="button">Join as Volunteer</button>
+            <button id="reset" type="button">Reset</button>
+        </section>
+
+        <!--Independent Collapsible FAQ Section-->
+        <section id="faq" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible" type="button">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button class="collapsible" type="button">What items should volunteers bring?</button>
+            <div class="content"><p>Please bring a reusable water bottle, hat or sunscreen, and covered shoes. Gloves and collection bags are provided.</p></div>
+
+            <button class="collapsible" type="button">Do participants receive merit points or certificates?</button>
+            <div class="content"><p>Yes, every registered volunteer who attends the full session will receive MyStar merit points and an e-certificate.</p></div>
+        </section>
+    </div>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
